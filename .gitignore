@@ -6,5 +6,9 @@ exercises
 *.d
 *.so
 *.txt
+!requirements.txt
 
 
+.venv/
+node_modules/
+.env
